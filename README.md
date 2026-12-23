@@ -3,6 +3,7 @@ a few things i've "built"
 | Project | What it is | Platform / Stack |
 | --- | --- | --- |
 | <img src="assets/icons/calbar.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; **[CalBar](https://github.com/TheHubOfGit/CalBar)** | a macOS menu bar app for checking your Google Calendar | macOS · Swift |
+| <img src="assets/icons/dock-profiles.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; **[Dock Profiles](https://github.com/TheHubOfGit/MacDockProfiles)** | a macOS menu bar app for saving and switching Dock layouts | macOS · Swift |
 | <img src="assets/icons/visual-git.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; **[Visual Git](https://github.com/TheHubOfGit/visual-git)** | a local web app for visualizing git history like a transit map | Node · React · TypeScript |
 | <img src="assets/icons/agent-hud.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; **[Agent HUD](https://github.com/TheHubOfGit/agent-hud)** | a Pixel Watch HUD for keeping an eye on your AI coding agents from your desk | Wear OS · Node · Swift |
 | <img src="assets/icons/agent-threads.png" width="26" height="26" align="absmiddle" alt="" />&nbsp; **[Agent Threads](https://github.com/TheHubOfGit/agent-threads)** | a Wear OS app for continuing your AI coding agent chats from your wrist | Wear OS · Kotlin · Cloudflare |
